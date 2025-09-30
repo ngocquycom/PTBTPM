@@ -1,0 +1,15 @@
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.GeneratedMSBuildEditorConfig.editorconfig
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.AssemblyInfoInputs.cache
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.AssemblyInfo.cs
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.csproj.CoreCompileInputs.cache
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.sourcelink.json
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\bin\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.exe
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\bin\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.deps.json
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\bin\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.runtimeconfig.json
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\bin\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.dll
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\bin\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.pdb
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.dll
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\refint\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.dll
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.pdb
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.genruntimeconfig.cache
+Z:\DPM225465\PTBTPM\DPM225465_Phạm Ngọc Quý_Real11_Flyweight\obj\Debug\net8.0\ref\DPM225465_Phạm Ngọc Quý_Real11_Flyweight.dll
